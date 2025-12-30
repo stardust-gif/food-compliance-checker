@@ -65,28 +65,3 @@ Welcome to the **Food Compliance Checker**, a web-based application designed to 
 
 ---
 
-## 👨‍💻 **Team Members**  
-We are a group of passionate RVCE students driven by our love for tech and making a positive impact through innovation!
-
-- **Aditya K** (1RV23ME011)  
-- **Ansh Ravi Kashyap** (1RV23CS040)  
-- **Shreya Ravi** (1RV23CD051)  
-- **Poorvi Bellur** (1RV23CD037)
-
----
-
-## 💡 **Future Plans**
-
-- Integrate voice search for hands-free product lookup.
-- Improve allergen detection with AI-based ingredient analysis.
-- Add more comprehensive compliance checks (non-FDA approved additives, country-specific regulations).
-
----
-
-Our **Food Compliance Checker** goes beyond the typical food labeling app by combining real-time barcode scanning, FDA regulatory checks, and user-friendly design with dark mode. It’s perfect for those who want to make informed food choices instantly, all while delivering a top-notch user experience. 🚀
-
----
-
-Let’s make **food safety** as simple as scanning a barcode! 💚
-
----
